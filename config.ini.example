@@ -1,0 +1,8 @@
+[Database]
+Driver=YOUR DRIVER
+Server=YOUR SERVER
+Database=YOUR DATABASE
+UID=YOUR ID
+PWD=YOUR PASSWORD
+TrustServerCertificate=yes
+TrustedConnection=yes
